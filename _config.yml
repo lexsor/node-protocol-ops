@@ -1,0 +1,7 @@
+title: NODE: PROTOCOL Operator Docs
+description: Unofficial player field guide for NODE: PROTOCOL
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true

@@ -1,0 +1,9 @@
+# Publish only the whitelisted files below; everything else stays local.
+/*
+!/.gitignore
+!/index.md
+!/_config.yml
+!/ALIASES.md
+!/tunnel_gen.py
+!/node_dash.py
+!/docs/
