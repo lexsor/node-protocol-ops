@@ -1,5 +1,5 @@
 ---
-title: NODE: PROTOCOL Operator Docs
+title: "NODE: PROTOCOL Operator Docs"
 ---
 
 # NODE: PROTOCOL Operator Docs
